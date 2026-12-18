@@ -1,0 +1,28 @@
+# Output and temporary files
+output/
+temp/
+Wav2Lip/results/
+Wav2Lip/temp/
+*.mp4
+*.avi
+*.wav
+*.mp3
+*.mkv
+*.webm
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.eggs/
